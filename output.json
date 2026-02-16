@@ -1,0 +1,70 @@
+{
+  "status": "success",
+  "applicant": {
+    "role": "applicant",
+    "primary_faces_detected": 1,
+    "comparisons": [
+      {
+        "document_class": "compare_with",
+        "filename": "2.1.webp",
+        "file_path": "test_data\\applicant\\compare_with\\2.1.webp",
+        "faces_found": 1,
+        "is_match": true,
+        "confidence": 66.66666666666666,
+        "distance": 0.6113383527895649,
+        "rotation_angle": 0,
+        "details": "Ensemble Verification Complete",
+        "evidence_card": "evidence_cards\\evidence_v2_applicant_2.1.webp_1771054734.jpg",
+        "ensemble_details": {
+          "ArcFace": {
+            "distance": 0.6356697403331569,
+            "verified": true
+          },
+          "GhostFaceNet": {
+            "distance": 0.7969687211956549,
+            "verified": false
+          },
+          "Facenet512": {
+            "distance": 0.401376596839883,
+            "verified": true
+          }
+        },
+        "forensics_report": {
+          "tamper_score": 0.011864546202358103,
+          "is_suspicious": false,
+          "lighting_check": "PASS",
+          "glare_detected": false
+        },
+        "iso_quality_check": null,
+        "deepfake_analysis": {
+          "deepfake_suspected": false,
+          "spectral_score": 1.016825942565459,
+          "reason": "Normal Spectral Distribution"
+        },
+        "compliance_check": {
+          "is_compliant": true,
+          "checks": {
+            "pose": {
+              "msg": "Frontal",
+              "ratio": 0.78,
+              "passed": true
+            },
+            "sharpness": {
+              "score": 188.4884887676948,
+              "passed": true
+            },
+            "background": {
+              "score": 0.05455927341443238,
+              "passed": false
+            },
+            "exposure": {
+              "msg": "Good Exposure",
+              "passed": true
+            }
+          }
+        }
+      }
+    ]
+  },
+  "co_applicants": []
+}

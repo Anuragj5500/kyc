@@ -1,0 +1,25 @@
+# Core AI & Face Recognition
+deepface==0.0.93
+tf-keras>=2.16.0
+tensorflow>=2.16.1
+arcface>=0.0.1
+retina-face>=0.0.17
+
+# Advanced Features (Liveness, OCR, Segmentation)
+pytesseract>=0.3.13
+rembg[cpu]>=2.0.72
+scikit-image>=0.23.2
+mediapipe>=0.10.11
+
+# Image Processing & Data
+numpy>=2.3.0
+opencv-python>=4.13.0
+scipy>=1.13.0
+pandas>=2.2.0
+Pillow>=10.3.0
+
+# Document Processing & Infrastructure
+pdf2image>=1.17.0
+openpyxl>=3.1.2
+python-dotenv>=1.0.1
+boto3>=1.34.0

@@ -1,0 +1,78 @@
+{
+  "status": "success",
+  "applicant": {
+    "role": "applicant",
+    "ocr_data": {},
+    "primary_faces_detected": 1,
+    "comparisons": [
+      {
+        "document_class": "compare_with",
+        "filename": "2.1.webp",
+        "file_path": "test_data\\applicant\\compare_with\\2.1.webp",
+        "faces_found": 1,
+        "is_match": true,
+        "confidence": 100.0,
+        "distance": 0.5930704751423668,
+        "rotation_angle": 0,
+        "details": "Ensemble Verification Complete",
+        "evidence_card": "evidence_cards\\evidence_v2_applicant_2.1.webp_1771101122.jpg",
+        "ensemble_details": {
+          "ArcFace": {
+            "distance": 0.6842761931477918,
+            "verified": true
+          },
+          "GhostFaceNet": {
+            "distance": 0.718836757037997,
+            "verified": true
+          },
+          "Facenet512": {
+            "distance": 0.37609847524131135,
+            "verified": true
+          }
+        },
+        "forensics_report": {
+          "tamper_score": 0.011864546202358103,
+          "is_suspicious": false,
+          "lighting_check": "PASS",
+          "glare_detected": false
+        },
+        "iso_quality_check": null,
+        "deepfake_analysis": {
+          "deepfake_suspected": false,
+          "spectral_score": 1.016825942565459,
+          "reason": "Normal Spectral Distribution"
+        },
+        "active_liveness": {
+          "active_check_passed": true,
+          "action_requested": "neutral",
+          "detected_emotion": "neutral",
+          "confidence": 88.95343017578125,
+          "details": "Action 'neutral' vs Detected 'neutral'"
+        },
+        "compliance_check": {
+          "is_compliant": true,
+          "checks": {
+            "pose": {
+              "msg": "Frontal",
+              "ratio": 0.78,
+              "passed": true
+            },
+            "sharpness": {
+              "score": 188.4884887676948,
+              "passed": true
+            },
+            "background": {
+              "score": 0.05455927341443238,
+              "passed": false
+            },
+            "exposure": {
+              "msg": "Good Exposure",
+              "passed": true
+            }
+          }
+        }
+      }
+    ]
+  },
+  "co_applicants": []
+}
