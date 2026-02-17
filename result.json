@@ -7,31 +7,31 @@
     "comparisons": [
       {
         "document_class": "compare_with",
-        "filename": "2.1.webp",
-        "file_path": "test_data\\applicant\\compare_with\\2.1.webp",
+        "filename": "Gemini_Generated_Image_r0c5t6r0c5t6r0c5.png",
+        "file_path": "test_data\\applicant\\compare_with\\Gemini_Generated_Image_r0c5t6r0c5t6r0c5.png",
         "faces_found": 1,
         "is_match": true,
-        "confidence": 100.0,
-        "distance": 0.5930705011368119,
+        "confidence": 66.66666666666666,
+        "distance": 0.6428623537038158,
         "rotation_angle": 0,
         "details": "Ensemble Verification Complete",
-        "evidence_card": "evidence_cards\\evidence_v2_applicant_2.1.webp_1771101401.jpg",
+        "evidence_card": "evidence_cards\\evidence_xai_applicant_Gemini_Generated_Image_r0c5t6r0c5t6r0c5.png_1771304693.jpg",
         "ensemble_details": {
+          "Facenet512": {
+            "distance": 0.7010429299451042,
+            "verified": false
+          },
           "ArcFace": {
-            "distance": 0.684276174742443,
+            "distance": 0.5734943466112254,
             "verified": true
           },
           "GhostFaceNet": {
-            "distance": 0.7188367746467935,
-            "verified": true
-          },
-          "Facenet512": {
-            "distance": 0.3760985540211992,
+            "distance": 0.6540497845551179,
             "verified": true
           }
         },
         "forensics_report": {
-          "tamper_score": 0.011864546202358103,
+          "tamper_score": 0.003247355857090643,
           "is_suspicious": false,
           "lighting_check": "PASS",
           "glare_detected": false
@@ -39,30 +39,30 @@
         "iso_quality_check": null,
         "deepfake_analysis": {
           "deepfake_suspected": false,
-          "spectral_score": 1.016825942565459,
+          "spectral_score": 0.9649579316062532,
           "reason": "Normal Spectral Distribution"
         },
         "active_liveness": {
           "active_check_passed": true,
           "action_requested": "neutral",
-          "detected_emotion": "neutral",
-          "confidence": 88.95341491699219,
-          "details": "Action 'neutral' vs Detected 'neutral'"
+          "detected_emotion": "fear",
+          "confidence": 89.54918670654297,
+          "details": "Action 'neutral' vs Detected 'fear'"
         },
         "compliance_check": {
-          "is_compliant": true,
+          "is_compliant": false,
           "checks": {
             "pose": {
               "msg": "Frontal",
-              "ratio": 0.78,
+              "ratio": 0.62,
               "passed": true
             },
             "sharpness": {
-              "score": 188.4884887676948,
-              "passed": true
+              "score": 62.75561114413861,
+              "passed": false
             },
             "background": {
-              "score": 0.05455927341443238,
+              "score": 0.06929392519976717,
               "passed": false
             },
             "exposure": {
